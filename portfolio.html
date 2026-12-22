@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kumar Mayank | BCA Portfolio</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    body {
+      color: #ffffff;
+      background-color: #050814;
+      overflow-x: hidden;
+    }
+
+    /* Fullscreen Live Animated Tech Video Canvas */
+    #techVideoCanvas {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      z-index: -2;
+      background: radial-gradient(circle at center, #0f172a 0%, #020617 100%);
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 18px 8%;
+      background: rgba(15, 23, 42, 0.75);
+      border-bottom: 1px solid rgba(56, 189, 248, 0.25);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      color: #38bdf8;
+    }
+
+    nav a {
+      color: #e2e8f0;
+      text-decoration: none;
+      margin-left: 20px;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 85vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .badge {
+      background: rgba(56, 189, 248, 0.18);
+      border: 1px solid #38bdf8;
+      color: #7dd3fc;
+      padding: 8px 18px;
+      border-radius: 50px;
+      font-size: 13px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: 46px;
+      margin-bottom: 12px;
+    }
+
+    .hero h1 span {
+      color: #38bdf8;
+    }
+
+    .hero p {
+      max-width: 620px;
+      font-size: 17px;
+      color: #cbd5e1;
+      line-height: 1.6;
+      margin-bottom: 28px;
+    }
+
+    .btn-group {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn {
+      padding: 12px 26px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 15px;
+    }
+
+    .btn-primary {
+      background: #0284c7;
+      color: #ffffff;
+    }
+
+    .btn-primary:hover {
+      background: #0369a1;
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.1);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    /* Sections */
+    section {
+      max-width: 1000px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 24px;
+      text-align: center;
+      color: #f8fafc;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 14px;
+      padding: 24px;
+    }
+
+    .card:hover {
+      border-color: #38bdf8;
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    .card p {
+      color: #cbd5e1;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 14px;
+    }
+
+    .tag {
+      display: inline-block;
+      background: rgba(56, 189, 248, 0.2);
+      color: #bae6fd;
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-size: 12px;
+      margin: 3px 4px 0 0;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      color: #94a3b8;
+      font-size: 13px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+
+  <canvas id="techVideoCanvas"></canvas>
+
+  <nav>
+    <div class="logo">KumarMayank.dev</div>
+    <div>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+    </div>
+  </nav>
+
+  <div class="hero">
+    <div class="badge">BCA Graduate • 7.73 CGPA • Manipal University Jaipur</div>
+    <h1>Hi, I am <span>Kumar Mayank</span></h1>
+    <p>
+      A motivated Bachelor of Computer Applications (BCA) graduate with <b>7.73 CGPA</b> from <b>Manipal University Jaipur</b>. 
+      Passionate about building clean, responsive, and user-friendly web applications.
+    </p>
+    <div class="btn-group">
+      <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+      <button type="button" class="btn btn-outline" id="profileBtn">Quick Profile</button>
+    </div>
+  </div>
+
+  <section id="education">
+    <h2 class="section-title">Academic Qualification</h2>
+    <div class="card" style="text-align: center; max-width: 650px; margin: 0 auto;">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p style="font-size: 16px; color: #ffffff; margin-bottom: 6px;">Manipal University Jaipur</p>
+      <p><b>Score: 7.73 CGPA (First Division)</b></p>
+      <span class="tag">Web Development</span>
+      <span class="tag">Database Management</span>
+      <span class="tag">Computer Fundamentals</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Smart Expense Tracker</h3>
+        <p>Personal finance web app to track daily income and expenses with real-time balance calculation and LocalStorage persistence.</p>
+        <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+      </div>
+      <div class="card">
+        <h3>2. Student Task &amp; Study Planner</h3>
+        <p>Productivity tool with priority tagging (High, Medium, Low), status filters (All, Pending, Completed), and live counters.</p>
+        <span class="tag">DOM Manipulation</span><span class="tag">JavaScript</span>
+      </div>
+      <div class="card">
+        <h3>3. Interactive Tech Portfolio</h3>
+        <p>Modern responsive portfolio featuring an HTML5 Canvas animated network background and clean project showcase.</p>
+        <span class="tag">HTML5 Canvas</span><span class="tag">CSS Grid</span><span class="tag">JavaScript</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="card" style="text-align: center;">
+      <span class="tag">HTML5</span>
+      <span class="tag">CSS3</span>
+      <span class="tag">JavaScript (ES6)</span>
+      <span class="tag">Responsive Design</span>
+      <span class="tag">Git &amp; GitHub</span>
+      <span class="tag">MS Office</span>
+    </div>
+  </section>
+
+  <footer>
+    Designed &amp; Developed by <b>Kumar Mayank</b> | BCA (7.73 CGPA) - Manipal University Jaipur
+  </footer>
+
+  <script>
+    // Profile Button Alert
+    document.getElementById("profileBtn").addEventListener("click", function () {
+      alert("Name: Kumar Mayank\nQualification: BCA (7.73 CGPA)\nUniversity: Manipal University Jaipur");
+    });
+
+    // Live Connected-Network Video Animation
+    const canvas = document.getElementById("techVideoCanvas");
+    const ctx = canvas.getContext("2d");
+
+    function resizeCanvas() {
+      canvas.width = window.innerWidth;
+      canvas.height = window.innerHeight;
+    }
+    resizeCanvas();
+    window.addEventListener("resize", resizeCanvas);
+
+    const nodes = [];
+    for (let i = 0; i < 70; i++) {
+      nodes.push({
+        x: Math.random() * canvas.width,
+        y: Math.random() * canvas.height,
+        vx: (Math.random() - 0.5) * 1.3,
+        vy: (Math.random() - 0.5) * 1.3,
+        radius: 2.5
+      });
+    }
+
+    function drawAnimation() {
+      ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        a.x += a.vx;
+        a.y += a.vy;
+
+        if (a.x < 0 || a.x > canvas.width) a.vx *= -1;
+        if (a.y < 0 || a.y > canvas.height) a.vy *= -1;
+
+        ctx.beginPath();
+        ctx.arc(a.x, a.y, a.radius, 0, Math.PI * 2);
+        ctx.fillStyle = "#38bdf8";
+        ctx.fill();
+
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dist = Math.hypot(a.x - b.x, a.y - b.y);
+          if (dist < 130) {
+            ctx.beginPath();
+            ctx.moveTo(a.x, a.y);
+            ctx.lineTo(b.x, b.y);
+            ctx.strokeStyle = "rgba(56, 189, 248, " + (1 - dist / 130) * 0.45 + ")";
+            ctx.lineWidth = 1;
+            ctx.stroke();
+          }
+        }
+      }
+      requestAnimationFrame(drawAnimation);
+    }
+
+    drawAnimation();
+  </script>
+
+</body>
+</html>
